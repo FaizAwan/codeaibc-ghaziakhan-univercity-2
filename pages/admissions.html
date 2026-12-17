@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admissions — Northfield University</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 36 12v14L20 34 4 26V12z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 12l8 4v8l-8 4-8-4v-8z" fill="currentColor"/></svg>
+        <span>Northfield <em>University</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html" class="active">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="#apply" class="btn btn-primary nav-cta">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Admissions</p>
+        <h1>Your Northfield story starts here.</h1>
+        <p class="lead">We review every application as a whole person: grades matter, but so do your story, ambition and potential.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid grid-4 steps">
+          <div class="step reveal"><span class="step-num">1</span><h3>Choose a program</h3><p>Browse our 120+ degrees and pick the one that fits you.</p></div>
+          <div class="step reveal"><span class="step-num">2</span><h3>Prepare documents</h3><p>Transcripts, one recommendation letter and a personal statement.</p></div>
+          <div class="step reveal"><span class="step-num">3</span><h3>Apply online</h3><p>One free application — no fee for Fall 2026.</p></div>
+          <div class="step reveal"><span class="step-num">4</span><h3>Get a decision</h3><p>Most decisions arrive within 4 weeks of applying.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="apply">
+      <div class="container narrow">
+        <div class="section-head reveal">
+          <p class="eyebrow">Fall 2026 intake</p>
+          <h2>Apply online</h2>
+          <p>This demo form saves your application in your browser only (localStorage) — connect a backend to store it for real.</p>
+        </div>
+        <form id="applyForm" class="form reveal" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fullName">Full name *</label>
+              <input class="input" id="fullName" name="fullName" required autocomplete="name" />
+              <p class="field-error" data-for="fullName" hidden>Please enter your full name.</p>
+            </div>
+            <div class="field">
+              <label for="email">Email *</label>
+              <input class="input" type="email" id="email" name="email" required autocomplete="email" />
+              <p class="field-error" data-for="email" hidden>Please enter a valid email address.</p>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="program">Program of interest *</label>
+              <select class="input" id="program" name="program" required>
+                <option value="">Select a program…</option>
+                <option>BSc Computer Science</option>
+                <option>BSc Biology</option>
+                <option>BBA Business Administration</option>
+                <option>BA Graphic Design</option>
+                <option>MBA</option>
+                <option>Other</option>
+              </select>
+              <p class="field-error" data-for="program" hidden>Please choose a program.</p>
+            </div>
+            <div class="field">
+              <label for="startTerm">Start term *</label>
+              <select class="input" id="startTerm" name="startTerm" required>
+                <option value="">Select a term…</option>
+                <option>Fall 2026</option>
+                <option>Spring 2027</option>
+              </select>
+              <p class="field-error" data-for="startTerm" hidden>Please choose a start term.</p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="statement">Personal statement *</label>
+            <textarea class="input" id="statement" name="statement" rows="5" required minlength="40" placeholder="Tell us why you want to study at Northfield (at least 40 characters)…"></textarea>
+            <p class="field-error" data-for="statement" hidden>Please write at least 40 characters.</p>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg">Submit application</button>
+          <p class="form-status" id="applyStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Tuition &amp; aid</p>
+          <h2>Transparent costs, generous aid</h2>
+        </div>
+        <div class="table-wrap reveal">
+          <table class="table">
+            <caption class="visually-hidden">Annual tuition and fees, 2026–27</caption>
+            <thead><tr><th scope="col">Category</th><th scope="col">Domestic</th><th scope="col">International</th></tr></thead>
+            <tbody>
+              <tr><td>Undergraduate tuition</td><td>$12,400</td><td>$24,800</td></tr>
+              <tr><td>Graduate tuition</td><td>$15,900</td><td>$28,600</td></tr>
+              <tr><td>Housing &amp; meals</td><td>$9,200</td><td>$9,200</td></tr>
+              <tr><td>Scholarship coverage (up to)</td><td>60%</td><td>50%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted reveal">Sample figures for demonstration — replace with your institution's real fees.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-light" href="../index.html">Northfield <em>University</em></a>
+        <p>1 University Drive<br />Northfield, VT 05663</p>
+      </div>
+      <nav aria-label="Footer links">
+        <h4>Explore</h4>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+18005550123">+1 (800) 555-0123</a><br /><a href="mailto:hello@northfield.edu">hello@northfield.edu</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Northfield University. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/apply.js"></script>
+</body>
+</html>

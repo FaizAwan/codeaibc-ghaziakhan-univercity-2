@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Northfield University</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 36 12v14L20 34 4 26V12z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 12l8 4v8l-8 4-8-4v-8z" fill="currentColor"/></svg>
+        <span>Northfield <em>University</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="admissions.html#apply" class="btn btn-primary nav-cta">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h1>We'd love to hear from you.</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div class="split-copy reveal">
+          <h2>Get in touch</h2>
+          <ul class="contact-list">
+            <li><strong>Admissions office</strong><br /><a href="tel:+18005550123">+1 (800) 555-0123</a><br />admissions@northfield.edu</li>
+            <li><strong>Campus tours</strong><br />Monday–Saturday, 9am–4pm<br />Meet at the Welcome Centre, Building A</li>
+            <li><strong>Address</strong><br />1 University Drive<br />Northfield, VT 05663</li>
+          </ul>
+          <figure class="split-media reveal">
+            <!-- Replace with a real map screenshot: <img src="images/map.png" alt="Map showing Northfield University campus" /> -->
+            <svg viewBox="0 0 480 320" role="img" aria-label="Stylised map of the campus area">
+              <rect width="480" height="320" fill="#eef2ee"/>
+              <path d="M0 90 H480" stroke="#cfd8cf" stroke-width="14"/>
+              <path d="M140 0 V320" stroke="#cfd8cf" stroke-width="10"/>
+              <path d="M320 0 V320" stroke="#cfd8cf" stroke-width="10"/>
+              <rect x="40" y="130" width="80" height="60" rx="6" fill="#d9e4d2"/>
+              <rect x="180" y="200" width="110" height="70" rx="6" fill="#d9e4d2"/>
+              <rect x="350" y="120" width="90" height="60" rx="6" fill="#d9e4d2"/>
+              <circle cx="240" cy="120" r="18" fill="#2f5d3a"/>
+              <circle cx="240" cy="120" r="8" fill="#f3c96b"/>
+            </svg>
+            <figcaption class="media-note">Illustration — replace with a real campus map</figcaption>
+          </figure>
+        </div>
+
+        <div class="split-copy reveal">
+          <h2>Send us a message</h2>
+          <p class="muted">Demo form — messages are saved in your browser only (localStorage).</p>
+          <form id="contactForm" class="form" novalidate>
+            <div class="field">
+              <label for="cName">Name *</label>
+              <input class="input" id="cName" name="name" required autocomplete="name" />
+              <p class="field-error" data-for="cName" hidden>Please enter your name.</p>
+            </div>
+            <div class="field">
+              <label for="cEmail">Email *</label>
+              <input class="input" type="email" id="cEmail" name="email" required autocomplete="email" />
+              <p class="field-error" data-for="cEmail" hidden>Please enter a valid email.</p>
+            </div>
+            <div class="field">
+              <label for="cTopic">Topic</label>
+              <select class="input" id="cTopic" name="topic">
+                <option>Admissions question</option>
+                <option>Book a campus tour</option>
+                <option>Program advice</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cMsg">Message *</label>
+              <textarea class="input" id="cMsg" name="message" rows="5" required minlength="10"></textarea>
+              <p class="field-error" data-for="cMsg" hidden>Please write at least 10 characters.</p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Send message</button>
+            <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-light" href="../index.html">Northfield <em>University</em></a>
+        <p>1 University Drive<br />Northfield, VT 05663</p>
+      </div>
+      <nav aria-label="Footer links">
+        <h4>Explore</h4>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+18005550123">+1 (800) 555-0123</a><br /><a href="mailto:hello@northfield.edu">hello@northfield.edu</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Northfield University. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>

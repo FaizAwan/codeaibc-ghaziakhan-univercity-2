@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academics — Northfield University</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 36 12v14L20 34 4 26V12z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M20 12l8 4v8l-8 4-8-4v-8z" fill="currentColor"/></svg>
+        <span>Northfield <em>University</em></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="../index.html">Home</a>
+        <a href="academics.html" class="active">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="admissions.html#apply" class="btn btn-primary nav-cta">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Academics</p>
+        <h1>Six faculties. 120+ degrees. One goal: your success.</h1>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <label class="visually-hidden" for="programSearch">Search programs</label>
+        <input type="search" id="programSearch" class="input" placeholder="Search programs (e.g. biology, MBA, design)…" />
+        <p class="muted" id="programCount" role="status"></p>
+        <div class="grid grid-3" id="programGrid"></div>
+        <p class="empty-state" id="programEmpty" hidden>No programs match your search. Try another keyword.</p>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container reveal">
+        <h2>Can't decide? Talk to an advisor.</h2>
+        <p>Our academic advisors help you match your interests to the right degree.</p>
+        <a href="contact.html" class="btn btn-light btn-lg">Contact an advisor</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-light" href="../index.html">Northfield <em>University</em></a>
+        <p>1 University Drive<br />Northfield, VT 05663</p>
+      </div>
+      <nav aria-label="Footer links">
+        <h4>Explore</h4>
+        <a href="academics.html">Academics</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+18005550123">+1 (800) 555-0123</a><br /><a href="mailto:hello@northfield.edu">hello@northfield.edu</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Northfield University. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/programs.js"></script>
+</body>
+</html>
